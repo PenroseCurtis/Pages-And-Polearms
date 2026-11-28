@@ -1,7 +1,7 @@
 [
 	{
 		"key": "Hub",
-		"backgroundSpritePath": "Backgrounds/Hub",
+		"backgroundSpritePath": "Hub",
 		"initialItemStates": [],
 		"initialNPCSpawns": [
 			{

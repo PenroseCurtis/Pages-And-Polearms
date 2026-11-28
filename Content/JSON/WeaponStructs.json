@@ -29,8 +29,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "Useful for defence, and taking down unarmored enemies",
-		"SpritePath": "Weapon/Longsword/Longsword_Sprite",
-		"IconPath": "Weapon/Longsword/Longsword_Icon",
+		"SpritePath": "Longsword_Sprite",
+		"IconPath": "Longsword_Icon",
 		"weaponTypes": [
 			0,
 			3,
@@ -50,8 +50,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A sword forged by the elves of Noboru",
-		"SpritePath": "Weapon/Longsword/Longsword_Sprite",
-		"IconPath": "Weapon/Longsword/Longsword_Icon",
+		"SpritePath": "Longsword_Sprite",
+		"IconPath": "Longsword_Icon",
 		"weaponTypes": [
 			0,
 			3,
@@ -71,8 +71,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A lighter sword, great on defence",
-		"SpritePath": "Weapon/Arming_Sword/Arming_Sword_Sprite",
-		"IconPath": "Weapon/Arming_Sword/Arming_Sword_Icon",
+		"SpritePath": "Arming_Sword_Sprite",
+		"IconPath": "Arming_Sword_Icon",
 		"weaponTypes": [
 			0,
 			3,
@@ -92,8 +92,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A heavy sword that is slow but can deal massive damage",
-		"SpritePath": "Weapon/Arming_Sword/Arming_Sword_Sprite",
-		"IconPath": "Weapon/Arming_Sword/Arming_Sword_Icon",
+		"SpritePath": "Arming_Sword_Sprite",
+		"IconPath": "Arming_Sword_Icon",
 		"weaponTypes": [
 			1,
 			3,
@@ -113,8 +113,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "Just an ordinary Shield",
-		"SpritePath": "Weapon/Shield/Shield_Sprite",
-		"IconPath": "Weapon/Shield/Shield_Icon",
+		"SpritePath": "Shield_Sprite",
+		"IconPath": "Shield_Icon",
 		"weaponTypes": [
 			5
 		],
@@ -133,8 +133,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A smaller shield",
-		"SpritePath": "Weapon/Shield/Shield_Sprite",
-		"IconPath": "Weapon/Shield/Shield_Icon",
+		"SpritePath": "Shield_Sprite",
+		"IconPath": "Shield_Icon",
 		"weaponTypes": [
 			2,
 			5
@@ -191,8 +191,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "Great for keeping enemies at bay",
-		"SpritePath": "Weapon/Spear/Spear_Sprite",
-		"IconPath": "Weapon/Spear/Spear_Icon",
+		"SpritePath": "Spear_Sprite",
+		"IconPath": "Spear_Icon",
 		"weaponTypes": [
 			0,
 			8,
@@ -212,8 +212,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A reinforced spear that can deal deadly strikes from afar",
-		"SpritePath": "Weapon/Spear/Spear_Sprite",
-		"IconPath": "Weapon/Spear/Spear_Icon",
+		"SpritePath": "Spear_Sprite",
+		"IconPath": "Spear_Icon",
 		"weaponTypes": [
 			1,
 			8,
@@ -234,8 +234,8 @@
 		"SpecialAttacks": [],
 		"Weight": 3.0,
 		"Description": "Small axe useful for disarming enemy shields",
-		"SpritePath": "Weapon/Hand_Axe/Hand_Axe_Sprite",
-		"IconPath": "Weapon/Hand_Axe/Hand_Axe_Icon",
+		"SpritePath": "Hand_Axe_Sprite",
+		"IconPath": "Hand_Axe_Icon",
 		"weaponTypes": [
 			0,
 			2,
@@ -257,8 +257,8 @@
 		"SpecialAttacks": [],
 		"Weight": 3.0,
 		"Description": "An axe that can be wielded in one hand",
-		"SpritePath": "Weapon/Hand_Axe/Hand_Axe_Sprite",
-		"IconPath": "Weapon/Hand_Axe/Hand_Axe_Icon",
+		"SpritePath": "Hand_Axe_Sprite",
+		"IconPath": "Hand_Axe_Icon",
 		"weaponTypes": [
 			0,
 			7
@@ -278,8 +278,8 @@
 		"SpecialAttacks": [],
 		"Weight": 3.0,
 		"Description": "A huge axe requiring both hands to wield",
-		"SpritePath": "Weapon/Hand_Axe/Hand_Axe_Sprite",
-		"IconPath": "Weapon/Hand_Axe/Hand_Axe_Icon",
+		"SpritePath": "Hand_Axe_Sprite",
+		"IconPath": "Hand_Axe_Icon",
 		"weaponTypes": [
 			1,
 			7
@@ -298,8 +298,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "An axe at the end of a wooden shaft",
-		"SpritePath": "Weapon/Long_Axe/Long_Axe_Sprite",
-		"IconPath": "Weapon/Long_Axe/Long_Axe_Icon",
+		"SpritePath": "Long_Axe_Sprite",
+		"IconPath": "Long_Axe_Icon",
 		"weaponTypes": [
 			1,
 			7,
@@ -320,8 +320,8 @@
 		"SpecialAttacks": [],
 		"Weight": 1.0,
 		"Description": "Small mace you can wield in your offhand. Useful for dealing with armored opponents, but not great on defence",
-		"SpritePath": "Weapon/Mace/Light_Mace_Sprite",
-		"IconPath": "Weapon/Mace/Light_Mace_Icon",
+		"SpritePath": "Light_Mace_Sprite",
+		"IconPath": "Light_Mace_Icon",
 		"weaponTypes": [
 			0,
 			2,
@@ -342,8 +342,8 @@
 		"SpecialAttacks": [],
 		"Weight": 1.0,
 		"Description": "Useful for dealing with armored foes, but not great on defence",
-		"SpritePath": "Weapon/Mace/Light_Mace_Sprite",
-		"IconPath": "Weapon/Mace/Light_Mace_Icon",
+		"SpritePath": "Light_Mace_Sprite",
+		"IconPath": "Light_Mace_Icon",
 		"weaponTypes": [
 			0,
 			10
@@ -363,8 +363,8 @@
 		"SpecialAttacks": [],
 		"Weight": 1.0,
 		"Description": "A large mace that requires both hands to use",
-		"SpritePath": "Weapon/Mace/Light_Mace_Sprite",
-		"IconPath": "Weapon/Mace/Light_Mace_Icon",
+		"SpritePath": "Light_Mace_Sprite",
+		"IconPath": "Light_Mace_Icon",
 		"weaponTypes": [
 			1,
 			10
@@ -383,8 +383,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A light blade",
-		"SpritePath": "Weapon/Dagger/Dagger_Sprite",
-		"IconPath": "Weapon/Dagger/Dagger_Icon",
+		"SpritePath": "Dagger_Sprite",
+		"IconPath": "Dagger_Icon",
 		"weaponTypes": [
 			0,
 			2,
@@ -408,8 +408,8 @@
 		"SpecialAttacks": [],
 		"Weight": 1.0,
 		"Description": "A smaller bow that is a little better in tight quarters",
-		"SpritePath": "Weapon/Longbow/Longbow_Sprite",
-		"IconPath": "Weapon/Longbow/Longbow_Icon",
+		"SpritePath": "Longbow_Sprite",
+		"IconPath": "Longbow_Icon",
 		"weaponTypes": [
 			1,
 			11
@@ -429,8 +429,8 @@
 		"SpecialAttacks": [],
 		"Weight": 1.0,
 		"Description": "A weapon capable of launching arrows with devastating speed and power",
-		"SpritePath": "Weapon/Longbow/Longbow_Sprite",
-		"IconPath": "Weapon/Longbow/Longbow_Icon",
+		"SpritePath": "Longbow_Sprite",
+		"IconPath": "Longbow_Icon",
 		"weaponTypes": [
 			1,
 			11
@@ -450,8 +450,8 @@
 		"SpecialAttacks": [],
 		"Weight": 1.0,
 		"Description": "A weapon capable of launching bolts with devastating speed and power",
-		"SpritePath": "Weapon/Crossbow/Crossbow_Sprite",
-		"IconPath": "Weapon/Crossbow/Crossbow_Icon",
+		"SpritePath": "Crossbow_Sprite",
+		"IconPath": "Crossbow_Icon",
 		"weaponTypes": [
 			1,
 			11
@@ -470,8 +470,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A spear that can be thrown from afar",
-		"SpritePath": "Weapon/Spear/Spear_Sprite",
-		"IconPath": "Weapon/Spear/Spear_Icon",
+		"SpritePath": "Spear_Sprite",
+		"IconPath": "Spear_Icon",
 		"weaponTypes": [
 			0,
 			8,
@@ -495,8 +495,8 @@
 		],
 		"Weight": 1.0,
 		"Description": "A staff that can heal wounds",
-		"SpritePath": "Weapon/Healing_Staff/Healing_Staff_Sprite",
-		"IconPath": "Weapon/Healing_Staff/Healing_Staff_Icon",
+		"SpritePath": "Healing_Staff_Sprite",
+		"IconPath": "Healing_Staff_Icon",
 		"weaponTypes": [
 			0,
 			6
@@ -515,8 +515,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A shoddy wooden spear",
-		"SpritePath": "Weapon/Goblin_Spear/Goblin_Spear_Sprite",
-		"IconPath": "Weapon/Goblin_Spear/Goblin_Spear_Icon",
+		"SpritePath": "Goblin_Spear_Sprite",
+		"IconPath": "Goblin_Spear_Icon",
 		"weaponTypes": [
 			0,
 			8,
@@ -536,8 +536,8 @@
 		},
 		"Weight": 1.0,
 		"Description": "A very poorly made bow",
-		"SpritePath": "Weapon/Goblin_Bow/Goblin_Bow_Sprite",
-		"IconPath": "Weapon/Goblin_Bow/Goblin_Bow_Icon",
+		"SpritePath": "Goblin_Bow_Sprite",
+		"IconPath": "Goblin_Bow_Icon",
 		"weaponTypes": [
 			1,
 			11

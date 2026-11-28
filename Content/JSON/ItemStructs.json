@@ -37,7 +37,7 @@
 			"Weight": 10,
 			"Opacity": 0.0,
 			"Description": "A ten pound weight",
-			"SpritePath": "Items/Misc/Weight_Sprite",
+			"SpritePath": "Weight_Sprite",
 			"IconPath": "Items/Misc/Weight",
 			"value": 0
 		  },
@@ -47,8 +47,8 @@
 			"Weight": 2,
 			"Opacity": 0.0,
 			"Description": "An empty bottle",
-			"SpritePath": "Potions/Empty_Bottle_Sprite",
-			"IconPath": "Potions/Empty_Bottle",
+			"SpritePath": "Empty_Bottle_Sprite",
+			"IconPath": "Empty_Bottle",
 			"value": 0
 		  },
 		  {
@@ -57,8 +57,8 @@
 			"Weight": 0,
 			"Opacity": 0.0,
 			"Description": "A shoddy trinked made by a goblin",
-			"SpritePath": "Potions/Empty_Bottle_Sprite",
-			"IconPath": "Potions/Empty_Bottle",
+			"SpritePath": "Empty_Bottle_Sprite",
+			"IconPath": "Empty_Bottle",
 			"value": 12
 		  }
 		]
